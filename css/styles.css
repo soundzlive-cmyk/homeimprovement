@@ -664,3 +664,8 @@ body.menu-open .intake-launch, body.menu-open .callbar { visibility: hidden !imp
   .nav__links a:not(.btn), .nav__drop { border-bottom-color: rgba(255,255,255,.14); }
   .nav__sub, .nav__links .nav__sub { background: #141414; }
 }
+
+/* ---- Top bar: white with navy text ---- */
+.topbar { background: #fff; color: #1e4d8f; border-bottom: 1px solid var(--line); }
+.topbar a { color: #1e4d8f; }
+.topbar a:hover { color: var(--gold-dk); }

@@ -183,6 +183,11 @@
     });
   });
 
+  // Before/after video: show the full frame while playing
+  document.querySelectorAll('.bba__vid video').forEach(function (v) {
+    v.addEventListener('play', function () { v.parentNode.classList.add('is-playing'); });
+  });
+
   var yr = document.getElementById('year');
   if (yr) yr.textContent = new Date().getFullYear();
 })();

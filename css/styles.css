@@ -735,3 +735,28 @@ body.pop-open { overflow: hidden; }
   .remodel__tag { left: .7rem; top: .7rem; }
 }
 @media (prefers-reduced-motion: reduce) { .remodel__fig { transition: none; } }
+
+/* ---- Bathrooms: before/after polaroids with Before/After tags ---- */
+.bba__label { display: flex; align-items: center; gap: 1rem; font-family: var(--font); color: var(--navy); font-size: .95rem; letter-spacing: .18em; text-transform: uppercase; margin: 0 auto 1rem; max-width: 760px; }
+.bba__label::after { content: ""; flex: 1; height: 1px; background: rgba(11,31,58,.2); }
+.bba__label--after { color: #a8862a; margin-top: 2rem; }
+.page-mag .bba__row { max-width: 760px; }
+.bba__row--before { grid-template-columns: repeat(3, 1fr); }
+.bba__row--after { grid-template-columns: repeat(6, 1fr); }
+.bba__row--after .bba__fig { grid-column: span 2; }
+.bba__row--after .bba__fig:nth-child(4) { grid-column: 2 / 4; }
+.bba__row--after .bba__fig:nth-child(5) { grid-column: 4 / 6; }
+.bba__row .gallery__item { aspect-ratio: 3 / 4; }
+.bba__fig { position: relative; }
+.bba__tag { position: absolute; left: 1rem; top: 1rem; z-index: 1; background: var(--navy); color: #fff; font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; padding: .28rem .55rem; border-radius: 2px; pointer-events: none; }
+.bba__tag--after { background: var(--gold); color: var(--navy); }
+.bba__vid { position: relative; background: #fff; cursor: default; }
+.bba__vid video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; background: var(--navy); }
+.bba__vid.is-playing video { object-fit: contain; }
+.page-mag .bba__fig--video:hover { transform: rotate(1deg); }
+@media (max-width: 560px) {
+  .bba__row--before, .bba__row--after { grid-template-columns: 1fr 1fr; }
+  .bba__row--after .bba__fig, .bba__row--after .bba__fig:nth-child(4) { grid-column: auto; }
+  .bba__row--before .bba__fig:nth-child(3), .bba__row--after .bba__fig:nth-child(5) { grid-column: 1 / -1; width: 62%; margin-inline: auto; }
+  .bba__tag { left: .6rem; top: .6rem; font-size: .6rem; }
+}

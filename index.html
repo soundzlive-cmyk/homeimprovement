@@ -26,7 +26,7 @@
   <meta name="theme-color" content="#13233a">
   <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="apple-touch-icon" href="images/favicon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261201b">
+  <link rel="stylesheet" href="css/styles.css?v=20261201bp">
   <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -419,7 +419,29 @@
   <button class="lightbox__nav lightbox__next" aria-label="Next photo">›</button>
 </div>
 
+<div class="promo-pop" id="holidayPop" hidden role="dialog" aria-modal="true" aria-labelledby="holidayPopTitle">
+  <div class="promo-pop__box">
+    <button type="button" class="promo-pop__close" aria-label="Close">×</button>
+    <picture>
+      <source srcset="images/holiday-early-bird.webp" type="image/webp">
+      <img class="promo-pop__img" src="images/holiday-early-bird.jpg" width="800" height="1000" loading="lazy" alt="Holiday Early Bird Special: book now for spring 2027 and lock in 2026 pricing. Kitchens, bathrooms, decks and patios, roofing and general repairs. Call 617-778-4403.">
+    </picture>
+    <form class="promo-pop__form" novalidate>
+      <h2 id="holidayPopTitle">Lock in 2026 pricing</h2>
+      <p>Leave your email and we'll reach out to reserve your spring project.</p>
+      <div class="promo-pop__row">
+        <label class="sr-only" for="holidayEmail">Email address</label>
+        <input type="email" id="holidayEmail" name="email" placeholder="Your email" autocomplete="email" required>
+        <button type="submit" class="btn btn--primary">Reserve my spot</button>
+      </div>
+      <p class="promo-pop__note" aria-live="polite"></p>
+      <button type="button" class="promo-pop__skip">No thanks</button>
+    </form>
+  </div>
+</div>
+
 <script src="js/main.js?v=20261201b"></script>
 <script src="js/intake.js?v=20261201b"></script>
+<script src="js/holiday.js?v=20261202"></script>
 </body>
 </html>

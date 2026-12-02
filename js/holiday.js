@@ -1,8 +1,8 @@
-/* Holiday Early Bird popup: flyer + email signup, emailed via FormSubmit */
+/* Spring 2027 promo popup: flyer + email signup, emailed via FormSubmit */
 (function () {
   var pop = document.getElementById('holidayPop');
   if (!pop) return;
-  var KEY = 'xpHolidayPop2026';
+  var KEY = 'xpSpringPop2027';
   var LEAD_URL = 'https://formsubmit.co/ajax/Expresservicescl@gmail.com';
   var DAY = 864e5;
 
@@ -55,9 +55,9 @@
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify({
-        _subject: 'Holiday Early Bird signup: ' + v,
+        _subject: 'Spring 2027 signup (lock in 2026 pricing): ' + v,
         _template: 'table', _captcha: 'false', _replyto: v,
-        Email: v, Offer: 'Holiday Early Bird Special (book for spring 2027, lock in 2026 pricing)',
+        Email: v, Offer: 'Your Dream Home Starts This Spring: lock in 2026 pricing for spring 2027 (book by Dec 31)',
         Source: 'Website homepage popup'
       })
     }).then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) !== 'true') throw 0; }); })

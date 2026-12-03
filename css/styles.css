@@ -747,6 +747,7 @@ body.pop-open { overflow: hidden; }
 .bba__row--after .bba__fig:nth-child(4) { grid-column: 2 / 4; }
 .bba__row--after .bba__fig:nth-child(5) { grid-column: 4 / 6; }
 .bba__row .gallery__item { aspect-ratio: 3 / 4; }
+.page-mag .bba__row--pair { grid-template-columns: 1fr 1fr; max-width: 640px; }
 .bba__fig { position: relative; }
 .bba__tag { position: absolute; left: 1rem; top: 1rem; z-index: 1; background: var(--navy); color: #fff; font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; padding: .28rem .55rem; border-radius: 2px; pointer-events: none; }
 .bba__tag--after { background: var(--gold); color: var(--navy); }

@@ -775,7 +775,8 @@ body.pop-open { overflow: hidden; }
 /* ===== Bathrooms cover: 30% shorter, slow pan/zoom with cycling color tints ===== */
 .mag-cover--bath { height: min(54.6vh, 504px); min-height: 308px; }
 .mag-cover--bath .mag-cover__img {
-  transform-origin: 50% 50%;
+  object-position: 50% 68%;
+  transform-origin: 50% 60%;
   animation: bathKenBurns 28s ease-in-out infinite alternate, bathFilters 24s ease-in-out infinite;
   will-change: transform, filter;
 }
@@ -801,6 +802,13 @@ body.pop-open { overflow: hidden; }
   0%, 100% { background: rgba(201,162,39,.35); }  /* gold */
   33% { background: rgba(31,58,104,.45); }        /* navy */
   66% { background: rgba(120,170,200,.35); }      /* cool blue */
+}
+@media (min-width: 821px) {
+  .mag-cover--bath .mag-cover__img {
+    left: auto; width: 60%; object-position: 50% 60%;
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 22%);
+    mask-image: linear-gradient(to right, transparent 0, #000 22%);
+  }
 }
 @media (max-width: 820px) {
   .mag-cover--bath { height: 49vh; min-height: 294px; }

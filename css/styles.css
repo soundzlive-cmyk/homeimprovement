@@ -761,3 +761,13 @@ body.pop-open { overflow: hidden; }
   .bba__row--before .bba__fig:nth-child(3), .bba__row--after .bba__fig:nth-child(5) { grid-column: 1 / -1; width: 62%; margin-inline: auto; }
   .bba__tag { left: .6rem; top: .6rem; font-size: .6rem; }
 }
+
+/* Instagram links */
+.topbar__right { display: inline-flex; align-items: center; gap: .9rem; }
+.topbar .topbar__right { display: inline-flex; }
+.ig-link, .footer__ig { display: inline-flex; align-items: center; color: var(--gold); }
+.ig-link svg, .footer__ig svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; }
+.ig-link svg .fill, .footer__ig svg .fill { fill: currentColor; stroke: none; }
+.ig-link:hover { opacity: .7; }
+.footer__ig:hover { color: #fff; }
+.footer__contact a.footer__ig { gap: .5rem; font-size: 1rem; }
